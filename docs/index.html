@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch the MuJoCo firefighting demo and explore the 19-slide project presentation.">
+  <meta name="color-scheme" content="dark">
+  <title>Ceiling-Rail Firefighting · Project archive</title>
+  <link rel="stylesheet" href="archive.css">
+  <script defer src="slides/slides.js"></script>
+  <script defer src="presentation.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./"><span aria-hidden="true"></span>Ceiling-Rail Firefighting</a>
+    <nav aria-label="Project links">
+      <a href="#demos">Demo</a>
+      <a href="#presentation">Presentation</a>
+      <a href="https://github.com/Minjea31/ceiling-rail-firefighting">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">MuJoCo · Gymnasium · PyTorch</p>
+        <h1 id="title">Ceiling-rail<br>firefighting<span>.</span></h1>
+        <p class="intro">A reinforcement learning agent navigates damaged ceiling rails, aims a nozzle, and extinguishes spreading fires in a warehouse simulation.</p>
+        <div class="actions">
+          <a class="button primary" href="#presentation">Open presentation</a>
+          <a class="button" href="#demos">Watch demo</a>
+        </div>
+      </div>
+      <img class="hero-image" src="media/fire.jpg" alt="Ceiling rails and a firefighting robot in the simulated warehouse" width="956" height="592">
+    </section>
+    <section id="demos" class="section" aria-labelledby="demo-title">
+      <div class="section-heading">
+        <h2 id="demo-title">Simulation demo</h2>
+        <p>Recorded MuJoCo run</p>
+      </div>
+      <div class="demo-player">
+        <article class="card" id="fire-demo">
+          <video controls playsinline preload="metadata" poster="media/fire.jpg" aria-label="Ceiling-rail firefighting demo">
+            <source src="media/fire.mp4" type="video/mp4">
+            <a href="media/fire.mp4">Open firefighting MP4</a>
+          </video>
+          <div class="card-copy"><h3>Ceiling-rail firefighting</h3><p>The trained policy moves along the ceiling rails and aims the nozzle as fires spread on the warehouse floor.</p></div>
+        </article>
+      </div>
+    </section>
+    <section id="presentation" class="section" aria-labelledby="presentation-title">
+      <div class="section-heading">
+        <h2 id="presentation-title">Firefighting presentation</h2>
+        <p>19 slides · Korean</p>
+      </div>
+      <div class="deck" id="slide-deck">
+        <div class="deck-top">
+          <label for="slide-select">Slide <select id="slide-select" aria-label="Go to slide"></select></label>
+          <button type="button" id="fullscreen">Full screen</button>
+        </div>
+        <img id="slide-image" src="slides/slide-01.webp" width="1633" height="919" alt="강화학습 기반 자율 소방 로봇">
+        <div class="deck-bottom">
+          <button type="button" id="prev" aria-label="Previous slide">← Previous</button>
+          <span id="slide-status" aria-live="polite">1 / 19</span>
+          <button type="button" id="next" aria-label="Next slide">Next →</button>
+        </div>
+      </div>
+      <div class="slide-extra">
+        <details>
+          <summary>Slide text</summary>
+          <div id="slide-text" lang="ko"></div>
+        </details>
+        <div id="slide-video" hidden>
+          <h3>Slide recording</h3>
+          <video controls playsinline preload="none" aria-label="Recording for this slide"></video>
+        </div>
+      </div>
+      <noscript><p>Enable JavaScript to navigate the slides. The slide images are also in the repository under <code>docs/slides/</code>.</p></noscript>
+    </section>
+  </main>
+  <footer><a href="https://github.com/Minjea31/ceiling-rail-firefighting">Project source on GitHub ↗</a></footer>
+</body>
+</html>
