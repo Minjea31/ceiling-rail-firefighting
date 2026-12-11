@@ -5,7 +5,6 @@ const status = document.querySelector('#slide-status');
 const previous = document.querySelector('#prev');
 const next = document.querySelector('#next');
 const fullscreen = document.querySelector('#fullscreen');
-const transcript = document.querySelector('#slide-text');
 const recording = document.querySelector('#slide-video');
 const player = recording.querySelector('video');
 let current = 0;
@@ -24,7 +23,6 @@ function show(index) {
   status.textContent = `${current + 1} / ${slides.length}`;
   previous.disabled = current === 0;
   next.disabled = current === slides.length - 1;
-  transcript.textContent = slide.text;
   recording.hidden = !slide.video;
   const video = slide.video ? `media/${slide.video}.mp4` : null;
   if (player.getAttribute('src') !== video) {

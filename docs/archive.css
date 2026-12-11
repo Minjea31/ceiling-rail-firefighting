@@ -14,7 +14,7 @@ body { margin: 0; background: var(--bg); color: var(--text); }
 a { color: inherit; text-underline-offset: .3em; }
 a:hover { color: var(--accent); }
 button, select { font: inherit; }
-:where(a, button, select, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+:where(a, button, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .site-header, main, footer { width: min(1180px, 100% - 3rem); margin-inline: auto; }
 .site-header {
   min-height: 74px;
@@ -54,7 +54,7 @@ button:disabled { opacity: .46; cursor: default; }
 .section-heading h2 { margin: 0; font-size: clamp(1.65rem, 3.5vw, 2.45rem); letter-spacing: -.045em; }
 .section-heading p { margin: 0; color: var(--muted); }
 .demo-player { max-width: 880px; margin-inline: auto; }
-.card, .deck, details, #slide-video { background: var(--card); border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; }
+.card, .deck, #slide-video { background: var(--card); border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; }
 .card video { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #0d141a; }
 .card-copy { padding: 1.1rem; }
 .card h3, #slide-video h3 { margin: 0; font-size: 1.02rem; }
@@ -66,10 +66,7 @@ button:disabled { opacity: .46; cursor: default; }
 #slide-image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #101820; }
 .deck:fullscreen { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; border-radius: 0; border: 0; }
 .deck:fullscreen #slide-image { height: 100%; }
-.slide-extra { display: grid; gap: .8rem; margin-top: .8rem; }
-details, #slide-video { padding: .9rem 1rem; }
-summary { cursor: pointer; }
-#slide-text { white-space: pre-line; line-height: 1.7; color: var(--muted); margin-top: .85rem; }
+#slide-video { margin-top: .8rem; padding: .9rem 1rem; }
 #slide-video video { display: block; width: min(100%, 770px); margin: 1rem auto 0; }
 footer { padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
 @media (max-width: 760px) {
